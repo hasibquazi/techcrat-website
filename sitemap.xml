@@ -1,14 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- Only include URLs that actually exist and return HTTP 200 -->
-  <!-- Add new URLs here only AFTER the corresponding page is built and live -->
-
   <url>
     <loc>https://www.techcrat.com/</loc>
-    <lastmod>2026-06-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-
 </urlset>
